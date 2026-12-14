@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/rime-atrium-ui-light-window",
+  "version": "1.0.0",
+  "description": "Configure a quarter-hour lighting interval with two draggable clock handles or native time fields.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rime-atrium-ui.git",
+    "directory": "light-window"
+  },
+  "exports": {
+    ".": "./light-window.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "light-window.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
