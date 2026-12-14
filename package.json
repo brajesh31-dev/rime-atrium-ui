@@ -1,0 +1,42 @@
+{
+  "name": "@brajesh31-dev/rime-atrium-ui",
+  "version": "1.0.0",
+  "description": "Interactive greenhouse scheduling and control examples",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rime-atrium-ui.git"
+  },
+  "exports": {
+    ".": "./rime-atrium-ui.js",
+    "./light-window": "./light-window/light-window.js",
+    "./frost-vent": "./frost-vent/frost-vent.js",
+    "./dose-budget": "./dose-budget/dose-budget.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "scripts": {
+    "test": "node --test tests/contracts.test.mjs",
+    "build": "node tools/build.mjs",
+    "test:packages": "node tools/verify-packages.mjs",
+    "test:browser": "node tools/browser-test.mjs"
+  },
+  "files": [
+    "rime-atrium-ui.js",
+    "LICENSE",
+    "README.md",
+    "light-window/light-window.js",
+    "frost-vent/frost-vent.js",
+    "dose-budget/dose-budget.js"
+  ]
+}
