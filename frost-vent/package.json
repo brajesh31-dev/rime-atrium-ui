@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/rime-atrium-ui-frost-vent",
+  "version": "1.0.0",
+  "description": "Choose a vent position with an independent simulated frost interlock.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rime-atrium-ui.git",
+    "directory": "frost-vent"
+  },
+  "exports": {
+    ".": "./frost-vent.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "frost-vent.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
