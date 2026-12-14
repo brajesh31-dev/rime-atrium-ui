@@ -1,0 +1,7 @@
+# Rime Atrium UI
+
+Three original kite-workshop browser controls.
+
+- [Light Window](light-window/README.md): Configure a quarter-hour lighting interval with two draggable clock handles or native time fields.
+- [Frost Vent](frost-vent/README.md): Choose a vent position with an independent simulated frost interlock.
+- [Dose Budget](dose-budget/README.md): Track a daily example light-hour quota with separately adjustable goal and logged totals.
