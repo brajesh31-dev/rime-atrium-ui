@@ -9,6 +9,7 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/rime-atrium-ui.git"
   },
+  "homepage": "https://brajesh31-dev.github.io/rime-atrium-ui/",
   "exports": {
     ".": "./rime-atrium-ui.js",
     "./light-window": "./light-window/light-window.js",
@@ -34,6 +35,7 @@
   "files": [
     "rime-atrium-ui.js",
     "LICENSE",
+    "NOTICE",
     "README.md",
     "light-window/light-window.js",
     "frost-vent/frost-vent.js",
