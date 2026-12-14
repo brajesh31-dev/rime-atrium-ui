@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/rime-atrium-ui-dose-budget",
+  "version": "1.0.0",
+  "description": "Track a daily example light-hour quota with separately adjustable goal and logged totals.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rime-atrium-ui.git",
+    "directory": "dose-budget"
+  },
+  "exports": {
+    ".": "./dose-budget.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dose-budget.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
