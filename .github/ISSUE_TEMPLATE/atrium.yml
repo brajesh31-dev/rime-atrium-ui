@@ -1,0 +1,22 @@
+name: Greenhouse control bug
+description: Report a schedule, frost, light budget, or packaging problem.
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: control
+    attributes:
+      label: Affected control
+      options:
+        - Light Window
+        - Frost Vent
+        - Dose Budget
+        - Gallery or package
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction and expected result
+      description: Include browser, version, clock times or input sequence and reduced-motion preference.
+    validations:
+      required: true
