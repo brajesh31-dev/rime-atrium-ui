@@ -2,7 +2,7 @@ import { copyFile, readFile, mkdir, rm, writeFile } from 'node:fs/promises';
 const dirs=['light-window','frost-vent','dose-budget'];
 await rm('dist',{recursive:true,force:true});
 await mkdir('dist');
-for(const file of ['index.html','atrium.css','rime-atrium-ui.js','LICENSE','llm.txt','llms.txt','ACCESSIBILITY.md','README.md','SECURITY.md'])await copyFile(file,'dist/'+file);
+for(const file of ['index.html','atrium.css','rime-atrium-ui.js','LICENSE','llm.txt','llms.txt','ACCESSIBILITY.md','README.md','SECURITY.md','CHANGELOG.md','CONTRIBUTING.md','RELEASE.md','NOTICE'])await copyFile(file,'dist/'+file);
 await mkdir('dist/docs/visuals',{recursive:true});
 for(const file of ['INTERACTION.md','VERIFICATION.md','visuals/clock-study.png'])await copyFile('docs/'+file,'dist/docs/'+file);
 await writeFile('dist/.nojekyll','');
